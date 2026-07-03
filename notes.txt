@@ -1,4 +1,3 @@
-Hello from MAIN branch!
+Hello from MAIN and CONFLICT-DEMO branches!
 im learning git!!
-
-this line waas added in dark-mode
+This line was added in the dark-mode branch.
