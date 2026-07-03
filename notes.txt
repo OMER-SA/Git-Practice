@@ -1,4 +1,4 @@
-Hello Git! 
+Hello from CONFLICT-DEMO branch!
 im learning git!!
 
 this line waas added in dark-mode
